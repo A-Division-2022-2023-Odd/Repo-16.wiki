@@ -10,6 +10,7 @@
 
    EMAIL-ID:
 
+
 2. NAME:
 
    USN NO:
@@ -20,15 +21,18 @@
 
    EMAIL-ID:
 
-3. NAME:
 
-   USN NO:
+3. NAME: Andy Blaise j
 
-   ROLL NO:
+   USN NO: 01fe22bme049
 
-   DIVISION:
+   ROLL NO: 148
 
-   EMAIL-ID:
+   DIVISION: A
+
+   EMAIL-ID: andyblaizejj@gmail.com / 01fe22bme049@kletech.ac.in 
+
+
 
 4. NAME: Prajwal
 
@@ -39,6 +43,7 @@
    DIVISION: A
 
    EMAIL-ID: prajwalpanadi@gmail.com or/ 01fe22bar022@kleteh.ac.in
+
 
 5. NAME:
 
