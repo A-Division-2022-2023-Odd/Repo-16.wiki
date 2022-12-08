@@ -2,8 +2,8 @@
 ## TEAM 16 MEMBERS INFO 
 |SL. NO|TEAM MEMBER NAME|ROLL NO.|USN NO.|GITHUB USERNAME|
 |------|----------------|--------|-------|---------------|
-|1|Andy Blaise J|148|01FE22BME049|andyblais
-|2|Prajwal|158|01FE22BAR022|
-|3|
-|4|
-|5|
+|1|Praveen S H|123|01FE22BCV024|
+|2|Abzal Imtiyaj |144|01FE22BME045
+|3|Andy Blaise J|148|01FE22BME049|andyblais
+|4|Prajwal|158|01FE22BAR022|prajwal0143
+|5|Asifahmad H|120|01FE22BCV021|
