@@ -5,4 +5,7 @@
 || |Give the signal for store products|
 |2|Seperate the products| Put them on a conveyer belt and move them to the drying|
 |3|Types of sorting|Move them to the detector for size identification after cleaning|
-|||Move them to the suitable traysize after learning their size|
+|||Move them to the suitable traysize after learning their size
+|4|Turn on the detector, then determine the size, colour, shape, and weight|Type of packing |
+|||Place them in a container or bag|
+|5|Turn off the machine|
