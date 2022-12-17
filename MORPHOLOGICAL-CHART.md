@@ -2,6 +2,7 @@
 |SL NO|Functions from user view|Function from designer view | 
 |-----|------------------------|----------------------------|
 |1|Starting indication | Glow a bulb |
-|-----|------------------------|Give the signal for store products|
-|2|Seperate the products|
-|
+|| |Give the signal for store products|
+|2|Seperate the products| Put them on a conveyer belt and move them to the drying|
+|3|Types of sorting|Move them to the detector for size identification after cleaning|
+|||Move them to the suitable traysize after learning their size|
