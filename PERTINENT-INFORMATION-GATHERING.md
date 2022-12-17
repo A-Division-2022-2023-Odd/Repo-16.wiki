@@ -13,8 +13,11 @@ WORKING:
 2. IDENTIFICATION SYSTEM: Main part of sorter, the identification system needs to record the optical information and set para
 meters.
 3. REJECTION SYSTEM: The sorting system consists auxiliary fittings, finished tanks, jet valves, air compressors, and filters. Pneumatic nozzles come standard with nearly 200 nozzles
+
 TYPES: Normal Mode and reverse Mode. Both sorting methods are suitable for grains sorting.
+
 Normal Mode is better for a mixture containing a lower proportion of impurities.
+
 Reverse Mode is ideal for mixtures with a higher percentage of impurities.
 
 [Parjwal.xlsx](https://github.com/A-Division-2022-2023-Odd/Repo-16/files/10156479/parjwal.xlsx)
