@@ -9,3 +9,6 @@
 |4|Turn on the detector, then determine the size, colour, shape, and weight|Type of packing |
 |||Place them in a container or bag|
 |5|Turn off the machine|
+
+
+# Function Tree
