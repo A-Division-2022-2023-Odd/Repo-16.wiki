@@ -16,6 +16,6 @@ Sl.No | Questions |Answers | Objectives | Functions | Constraint |
 |11|Input capacity of the machine ?|1kg |||✅|
 |12|Movement of items ?|Conver belt ||✅|
 |13|sorting method ?|by size\colour||✅|
-|15|Budget? ||||✅|
+|15|Budget? |5,000/-|||✅|
 
 
