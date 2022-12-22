@@ -1,4 +1,4 @@
-# [A]LIST OF FUNCTIONS
+# [A].LIST OF FUNCTIONS
 |SL NO|Functions from user view|Function from designer view | 
 |-----|------------------------|----------------------------|
 |1|Starting indication | Glow a bulb |
@@ -11,6 +11,27 @@
 |5|Turn off the machine|
 
 
- # FUNCTION TREE
+ # [B].FUNCTION TREE
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/119561851/208934333-64e86913-e772-417c-917f-d7a592da7567.png)
+
+#  [C].Morphological chart
+|SL.NO|SUB FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
+|-----|-------------|-------|-------|-------|-------|
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
+|8|
+|9|
+|10|
+
+# [D].. Generated concepts
+|SL.NO|SUBFUNCTIONS|CONCEPT-1|CONCEPT-2|CONCEPT-3|CONCEPT-4|
+|-----|-----------|----------|---------|---------|---------|
+||
+||
+||
