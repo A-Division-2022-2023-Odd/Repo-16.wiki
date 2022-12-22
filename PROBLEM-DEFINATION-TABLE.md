@@ -1,5 +1,5 @@
 # PROBLEM DEFINATION TABLE
-## BY ANDY BLAISE 
+
 
 Sl.No | Questions |Answers | Objectives | Functions | Constraint |
 |-----|-----------|--------|------------|-----------|------------|
