@@ -1,5 +1,4 @@
-# PARTINENT INFORMATION
-## BY ANDY BLAISE.J 
+#  1. PARTINENT GATHERING INFORMATION
 
 |SL.NO|COMPONENTS OR PARTS TO USE|MECHANISM/WORKING PRINCIPLE IDENTIFIED | LINKS |
 |-----|--------------------------|---------------------------------------|-------|
