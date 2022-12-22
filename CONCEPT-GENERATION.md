@@ -1,4 +1,4 @@
-# FUNCTIONS
+# [A]LIST OF FUNCTIONS
 |SL NO|Functions from user view|Function from designer view | 
 |-----|------------------------|----------------------------|
 |1|Starting indication | Glow a bulb |
