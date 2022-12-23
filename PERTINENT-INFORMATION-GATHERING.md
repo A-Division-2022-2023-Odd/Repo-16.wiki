@@ -4,6 +4,10 @@ PRINCIPLE: Separation based on size, color, shape, and defect, and then decide t
 
 APPLICATION: Peanuts, Michigan navy beans(for baked beans), rice, diced carrot, maize kernels, cereals, snack foods and small fruits etc.....
 
+
+
+![fruit-and-vegetable-sorting-machine](https://user-images.githubusercontent.com/119561851/209310660-4452d209-311f-4e79-b98c-8a57c3a1f3ef.jpg)
+
 WORKING: 
 1. FEEDER: The angle, shape and lining material of the chute are altered to control the velocity of the piecesasthey pass a photo detector/Sensor.
 2. DETECTOR: Provided infrared and ultraviolet light inside with color detecting sensors(Photocells) to capture the each food surface color and send the singles to controlling devices with in second for selection or rejection process.
