@@ -18,4 +18,4 @@
 |6|Servo motor|----|2|
 |7|Colour sensor|----|1|
 |8|single strand wire|----|  |
-|9|
+|9|Bread board|||
